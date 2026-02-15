@@ -1,3 +1,4 @@
+<img src"./ThumbNail.png">
 ## A Simple integrated file structure with backend and frontend build that has authentication prebuild and the user data of signup or signin is stored in mongoDB using the API.
 
 ## How to locally setup
